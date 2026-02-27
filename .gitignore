@@ -1,0 +1,142 @@
+# ========================== Python 核心忽略规则 ========================== 
+# 字节码文件（Python 编译产物） 
+__pycache__/ 
+*.py[cod] 
+*$py.class 
+# Python 2 旧版编译产物 
+*.so 
+.Python 
+env/ 
+build/ 
+develop-eggs/ 
+dist/ 
+downloads/ 
+eggs/ 
+.eggs/ 
+lib/ 
+lib64/ 
+parts/ 
+sdist/ 
+var/ 
+wheels/ 
+*.egg-info/ 
+.installed.cfg 
+*.egg 
+MANIFEST 
+# ========================== Cython 专属忽略规则 ========================== 
+# Cython 源文件之外的编译产物 
+*.pxd        # 若不需要提交 pxd 声明文件可注释此行（建议保留 pxd，删除此规则） 
+*.pxi        # 若不需要提交 pxi 包含文件可注释此行 
+*.dll        # Windows 动态链接库 
+*.lib        # Windows 静态库 
+*.obj        # 编译中间产物（Windows） 
+*.o          # 编译中间产物（Linux/macOS） 
+*.a          # 静态库（Linux/macOS） 
+*.dylib      # macOS 动态库 
+cython_debug/ # Cython 调试目录 
+*.pyx.d      # Cython 依赖文件 
+*.pyxbld/    # Cython 构建目录 
+build_temp/  # 临时构建目录 
+# ========================== 虚拟环境 ========================== 
+# venv/virtualenv 虚拟环境 
+venv/ 
+ENV/ 
+env/ 
+.env/ 
+.venv/ 
+env* 
+*.venv 
+# conda 环境 
+.conda/ 
+conda-env.yml 
+conda-meta/ 
+envs/ 
+# pipenv 相关 
+Pipfile.lock 
+Pipfile*.lock 
+# poetry 相关 
+poetry.lock 
+.venv 
+# ========================== 测试/覆盖率 ========================== 
+# pytest/unittest 测试相关 
+.coverage 
+htmlcov/ 
+.pytest_cache/ 
+.coverage.* 
+coverage.xml 
+*.cover 
+*.py,cover 
+nosetests.xml 
+# ========================== 日志/临时文件 ========================== 
+*.log 
+*.tmp 
+*.temp 
+*.pid 
+*.seed 
+*.swp 
+.DS_Store 
+*.swo 
+*~ 
+# ========================== 环境变量/敏感配置 ========================== 
+.env 
+.env.local 
+.env.development 
+.env.test 
+.env.production 
+*.env 
+.secret 
+*.key 
+# ========================== Jupyter Notebook ========================== 
+.ipynb_checkpoints 
+*/.ipynb_checkpoints/* 
+*.ipynb 
+# 只保留源码，忽略输出结果 
+*.ipynb.filtered 
+# ========================== 构建/打包 ========================== 
+# 打包产物 
+dist/ 
+build/ 
+*.whl 
+*.tar.gz 
+*.egg-info/ 
+*.pyz 
+*.pyc 
+# ========================== 编辑器/工具 ========================== 
+# VS Code 
+.vscode/ 
+!.vscode/extensions.json 
+!.vscode/settings.json 
+# PyCharm/IntelliJ 
+.idea/ 
+*.iml 
+*.iws 
+*.ipr 
+out/ 
+cmake-build-*/ 
+# Vim 
+*.swp 
+*.swo 
+.*.sw? 
+# macOS/Linux/Windows 系统文件 
+.DS_Store 
+Thumbs.db 
+ehthumbs.db 
+[Dd]esktop.ini 
+# ========================== 其他 Python 工具 ========================== 
+# mypy 类型检查 
+.mypy_cache/ 
+.dmypy.json 
+dmypy.json 
+# black 格式化工具 
+.black-cache/ 
+# flake8 检查 
+.flake8 
+.flake8.cache 
+# pylint 
+.pylint.d/ 
+pylintrc 
+.pylintrc 
+# tox 测试环境 
+.tox/ 
+*.sgf
+*.txt
